@@ -14,3 +14,5 @@ Markdown supports two header formats. The wiki editor uses the “atx’-style h
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs.
 
 If you want to create a line break, end a line with two or more spaces, then hit Return/Enter.
+![car-banner](https://cloud.githubusercontent.com/assets/28621822/25949515/68de293c-3675-11e7-9cd7-3b0b9926190b.png)
+
