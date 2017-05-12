@@ -1,6 +1,6 @@
 [[Home]]
-* Purpose
-* Headers
+* [[Introduction]]
+  * [[Headers]]
 #### Lists
 * Code Blocks
 * Horizontal Rules
