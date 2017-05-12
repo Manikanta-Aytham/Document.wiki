@@ -1,6 +1,8 @@
 [[Home]]
 * [[Introduction]]
   * [[Headers]]
-#### Lists
-* Code Blocks
-* Horizontal Rules
+  * [[Header1]]
+
+[[Lists]]
+* [[Code Blocks]]
+* [[Horizontal Rules]]
