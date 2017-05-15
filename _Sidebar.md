@@ -3,6 +3,6 @@
   * [[Headers]]
   * [[Header1]]
 
-[[Lists]]
-* [[Code Blocks]]
-* [[Horizontal Rules]]
+* [[Lists]]
+  * [[Code Blocks]]
+  * [[Horizontal Rules]]
