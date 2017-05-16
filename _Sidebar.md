@@ -6,3 +6,6 @@
 * [[Lists]]
   * [[Code Blocks]]
   * [[Horizontal Rules]]
+* [[Blockquotes]]
+  * [[Headers]]
+  * [[Horizontal Rules]]
