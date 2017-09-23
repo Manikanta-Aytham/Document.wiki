@@ -10,7 +10,7 @@ TO create a paragraph, simply create a block of text that is not separated by on
 |Cost   |Taste|Cool  |
 |Life   |Lite |Twist |
 
-
+==
 | S No | Name | ID |
 |------|------|------|
 |   1  | Mani | 2672 |
